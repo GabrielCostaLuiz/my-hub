@@ -1,0 +1,14 @@
+import React from 'react';
+import { Stack } from 'expo-router';
+
+export default function ShoppingLayout() {
+  return (
+    <Stack screenOptions={{ headerShown: false }}>
+      <Stack.Screen name="(tabs)" />
+      <Stack.Screen
+        name="[listId]"
+        options={{ headerShown: false }}
+      />
+    </Stack>
+  );
+}
